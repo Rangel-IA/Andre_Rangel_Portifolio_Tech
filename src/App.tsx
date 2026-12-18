@@ -390,7 +390,7 @@ export default function App() {
                 </span>
               </h1>
               <h2 className="text-xl md:text-2xl text-primary font-medium italic tracking-wide mt-2 whitespace-normal sm:whitespace-nowrap">
-                Arquiteto de Sistemas e Soluções Inteligentes com IA.
+                Automação e IA aplicadas a operações de suporte e atendimento
               </h2>
             </motion.div>
             
