@@ -513,7 +513,7 @@ export default function App() {
           variants={staggerContainer}
         >
           <motion.div variants={fadeIn}>
-            <span className="font-mono text-xs text-accent uppercase tracking-widest">02 // Ecossistemas Implementados</span>
+            <span className="font-mono text-xs text-accent uppercase tracking-widest">Ecossistemas e Propostas</span>
           </motion.div>
           
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
